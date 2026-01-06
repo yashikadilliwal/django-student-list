@@ -1,0 +1,16 @@
+ body {
+    background: #006341;
+ }
+ .card {
+    width: 20rem;             /* slightly wider than before */
+    border-radius: 15px;      /* rounded corners */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2); /* soft shadow for depth */
+    overflow: hidden;         /* ensures image corners match card corners */
+    transition: transform 0.3s, box-shadow 0.3s; /* smooth hover effect */
+}
+.student-link {
+    color: #006341;              /* Bootstrap primary blue */
+    font-weight: 600;            /* semi-bold */
+    text-decoration: none;       /* remove underline */
+    transition: color 0.3s, transform 0.2s;
+}
